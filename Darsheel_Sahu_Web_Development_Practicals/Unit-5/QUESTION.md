@@ -1,0 +1,3 @@
+Practical 5 – Unit 5: Web Hosting and Deployment
+Design and Deploy a Personal Portfolio Website.
+Requirements completed in the website: About Me, Education, Skills and Contact sections; responsive HTML/CSS portfolio; organized unit folder; `student.json` data file; JavaScript reads portfolio data. Deployment steps are in the root README. GitHub repository creation, upload, GitHub Pages publishing and live-site testing must be completed in the student's own GitHub account.
